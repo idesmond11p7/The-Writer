@@ -43,6 +43,9 @@ import {
   ChevronDown,
   ChevronUp,
   Sun,
+  Sunrise,
+  PenTool,
+  Coffee,
 } from 'lucide-react';
 
 import InvestigationHub from '@/components/InvestigationHub';
@@ -56,9 +59,15 @@ import LedgerBoundaryModal from '@/components/LedgerBoundaryModal';
 import Experiment01Showcase from '@/components/Experiment01Showcase';
 import Chapter9DirectiveStudio from '@/components/Chapter9DirectiveStudio';
 import Chapter5Studio from '@/components/Chapter5Studio';
+import Chapter6Studio from '@/components/Chapter6Studio';
+import Chapter7Studio from '@/components/Chapter7Studio';
+import Chapter8Studio from '@/components/Chapter8Studio';
 
 type SectionId =
   | 'chapter5'
+  | 'chapter6'
+  | 'chapter7'
+  | 'chapter8'
   | 'chapter9'
   | 'experiment01'
   | 'overview'
@@ -78,6 +87,24 @@ interface NavItem {
 }
 
 const NAV_ITEMS: NavItem[] = [
+  {
+    id: 'chapter8',
+    label: 'Ch. 8 Waiting',
+    icon: Coffee,
+    description: 'Complete (Scenes 1–4), Micro-Concession Trap & Ch. 9 Seam',
+  },
+  {
+    id: 'chapter7',
+    label: 'Ch. 7 The Examination',
+    icon: PenTool,
+    description: 'Complete (Beats 1–6), Q24, Applicant 1038 & Ch. 8 Seam',
+  },
+  {
+    id: 'chapter6',
+    label: 'Ch. 6 Soma Revision',
+    icon: Sunrise,
+    description: '6 Surgical Blocks, Corridor Encounter & Scribble Hub Copy',
+  },
   {
     id: 'chapter5',
     label: 'Ch. 5 Soma Revision',
@@ -152,7 +179,7 @@ export default function WriterAppShell() {
     getWorkspaceSnapshot,
     getServerWorkspaceSnapshot
   );
-  const [activeSection, setActiveSection] = useState<SectionId>('chapter5');
+  const [activeSection, setActiveSection] = useState<SectionId>('chapter8');
   const [isLedgerModalOpen, setIsLedgerModalOpen] = useState<boolean>(false);
   const [isPinTrayExpanded, setIsPinTrayExpanded] = useState<boolean>(false);
 
@@ -650,6 +677,9 @@ export default function WriterAppShell() {
 
         {/* Dynamic Section Viewport */}
         <div className="flex-1 overflow-hidden flex flex-col">
+          {activeSection === 'chapter8' && <Chapter8Studio />}
+          {activeSection === 'chapter7' && <Chapter7Studio />}
+          {activeSection === 'chapter6' && <Chapter6Studio />}
           {activeSection === 'chapter5' && <Chapter5Studio />}
           {activeSection === 'chapter9' && <Chapter9DirectiveStudio />}
 
@@ -832,6 +862,20 @@ function OverviewSection({
             <span>Intellectual & Narrative Workstation</span>
           </div>
           <div className="flex flex-wrap items-center gap-2.5">
+            <button
+              onClick={() => onNavigate('chapter7')}
+              className="px-3.5 py-2 bg-sky-950/60 hover:bg-sky-900/60 border border-sky-500/50 text-sky-200 font-semibold rounded-lg text-xs font-mono transition-colors flex items-center gap-2 shadow-lg shadow-sky-500/10"
+            >
+              <PenTool className="w-3.5 h-3.5 text-sky-400" />
+              <span>Ch. 7 The Examination</span>
+            </button>
+            <button
+              onClick={() => onNavigate('chapter6')}
+              className="px-3.5 py-2 bg-teal-950/60 hover:bg-teal-900/60 border border-teal-500/50 text-teal-200 font-semibold rounded-lg text-xs font-mono transition-colors flex items-center gap-2 shadow-lg shadow-teal-500/10"
+            >
+              <Sunrise className="w-3.5 h-3.5 text-teal-400" />
+              <span>Ch. 6 Soma Revision</span>
+            </button>
             <button
               onClick={() => onNavigate('chapter5')}
               className="px-3.5 py-2 bg-emerald-950/60 hover:bg-emerald-900/60 border border-emerald-500/50 text-emerald-200 font-semibold rounded-lg text-xs font-mono transition-colors flex items-center gap-2 shadow-lg shadow-emerald-500/10"

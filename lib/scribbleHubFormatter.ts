@@ -94,7 +94,7 @@ If you enjoyed this chapter, please consider leaving a rating, adding the story 
         .filter(Boolean);
       return paragraphs.join('\n\n');
     })
-    .join('\n\n        * * *\n\n');
+    .join('\n\n***\n\n');
 
   return {
     chapterTitle: title,

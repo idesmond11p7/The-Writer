@@ -141,6 +141,7 @@ function initializeFromStorage() {
       const parsed = JSON.parse(rawV2) as WorkspaceState;
       if (parsed && Array.isArray(parsed.chapters)) {
         currentWorkspaceState = migrateWorkspaceState(parsed);
+        window.localStorage.setItem(STORAGE_KEY, JSON.stringify(currentWorkspaceState));
         return;
       }
     }
