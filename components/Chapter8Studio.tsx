@@ -20,6 +20,7 @@ import {
 import {
   CHAPTER_8_METADATA,
   CHAPTER_8_FULL_TEXT,
+  CHAPTER_8_PASS1_TEXT,
   CHAPTER_8_PASS2_TEXT,
   CHAPTER_8_SECTIONS,
 } from '@/lib/chapter8Text';
@@ -27,36 +28,50 @@ import ScribbleHubCopyModal from './ScribbleHubCopyModal';
 
 const CONTINUITY_LOCKS = [
   {
-    label: 'Ch. 7 Pickup & Behavioral Contradictions (Scene 1)',
+    label: 'Ch. 7 Kettle Pickup & Exact Pocket State (Scene 1)',
     detail:
-      'Opens on the dented kettle boiling under harsh kitchen white beside 1044 and the Overseas Transfer dossier. Ira pours steaming tea then leaves it untouched, pockets his dead silver Panasonic, skips gloves/toggles, and leaves the fluorescent tube burning.',
+      'Opens as the kettle lid chatters under the kitchen tube. Ira leaves steaming tea untouched beside the chipped mug, grabs his brass key, and checks his duffel coat pockets (black wallet + scratched, dead-silent silver Panasonic flip phone—zero paper map, zero dead-battery line).',
   },
   {
-    label: 'Optical Cut & Sodium Bitumen Physics (Scene 2)',
+    label: 'Soma-Belt Night Walk & POV Optics (Scene 2)',
     detail:
-      'Cuts directly from flat kitchen white to amber-orange sodium light with zero footstep/door choreography. Dark foliage and compacts collapse into matte charcoal; damp bitumen turns from dry stone underfoot into bruised amber-and-crimson mirror bands ahead.',
+      'Leather lace-ups down the iron stairs past the locked dry cleaner shutter. Wet asphalt ribbons, stray hair strand catching forest-green and pale gold only in a vending machine\u2019s white-blue pool, bike chain & distant *kan-kan-kan* over dark roofs.',
   },
   {
-    label: 'Tungsten Pendants, Light-Carved Locals & False Win (Scene 3)',
+    label: 'Noguchi-san\u2019s Kissaten & Deadpan False Win (Scene 3)',
     detail:
-      'Siphon-lit Counter Woman, sconce-rimmed Silent Regular behind his broadsheet, 40-second menu stall, steady water-glass hands vs. racing threat script, and clipped house blend + thick toast order before the brass bell rattles.',
+      'Strict 2\u20133 living anchors each for the owner and window regular. Ira jumps the gun half a beat early with a dead-flat order; she pauses over brass half-frames with a single \u201cHai.\u201d before toast and coffee arrive.',
   },
   {
-    label: 'Lighting-Carved Youths & Predictive Crash (Scene 4)',
+    label: 'Ryoji & Kenta: Organic POV & Key Errand (Scene 4)',
     detail:
-      'Youth 1 (ash-brown waxed hair, dark roots, open blouson, wallet chain, Mild Seven, flip phone) & Youth 2 (glossy dark track jacket, sleeve stripes, ball-chain, low mesh cap). Flat \u201cNo.\u201d surrenders isolation; Ira\u2019s unblinking stall is misread as cool nerve.',
+      'Ryoji orders aloud (\u201cNoguchi-san, two hot coffees\u201d), snapping his flip phone (*Clack.*) with an unlit Seven Stars while Kenta\u2019s heavy charcoal canvas parka fills the aisle. Heavy metal clinks inside the vinyl pouch before Ryoji names the shutter key, scribbles the napkin, and drops a \u00a5500 coin.',
   },
   {
-    label: '4-Step Zero-Threat Micro-Concession Trap (Scene 4)',
+    label: 'Stepping Out & Quiet Anomalies (Scene 5)',
     detail:
-      'Uninvited elbow & aisle-narrowing mass \u2192 \u201csteady head\u201d ego-hook \u2192 casual two-block station walk pull \u2192 Ira settles his own plastic bill slip at the register while Youth 2 holds the frosted glass door open half a beat early without a single threat.',
+      'One glance back across fogged glass as the room rolls on without him. Still air biting sharper around neck and wrists, a streetlight shadow off-angle on a rolled steel shutter, double-take suppressed without self-diagnosis.',
   },
   {
-    label: 'Exact Same-Night Chapter 9 Handoff (~8:05 PM)',
+    label: 'Typography & Chapter 9 Overpass Handoff',
     detail:
-      'Optical cut back into 4\u00b0C orange sodium glare: Youth 1\u2019s bleached hair collapses instantly into dull burnt-orange straw half a step ahead, Youth 2 falls half a pace off Ira\u2019s right shoulder, closing cleanly on \u201cTwo blocks. Keep it quiet. Peel off at the main intersection.\u201d',
+      'Italics reserved strictly for *1044*, *kan-kan-kan*, and *clack*; plain roman text for Jonah\u2019s dry internal pivots; four *** breaks across Scenes 1\u20135; ends walking alone toward the elevated overpass.',
   },
 ];
+
+function renderInlineItalics(text: string): React.ReactNode[] {
+  const parts = text.split(/(\*[^*]+\*)/g);
+  return parts.map((part, idx) => {
+    if (part.startsWith('*') && part.endsWith('*') && part.length > 2) {
+      return (
+        <em key={idx} className="italic text-stone-100">
+          {part.slice(1, -1)}
+        </em>
+      );
+    }
+    return <React.Fragment key={idx}>{part}</React.Fragment>;
+  });
+}
 
 export default function Chapter8Studio() {
   const [activeTab, setActiveTab] = useState<'manuscript' | 'audit'>('manuscript');
@@ -86,16 +101,16 @@ export default function Chapter8Studio() {
           <div className="flex flex-wrap items-center justify-between gap-4">
             <div className="flex items-center gap-2.5 text-xs font-mono uppercase tracking-widest text-amber-400">
               <Coffee className="w-4 h-4" />
-              <span>Chapter 8 · The Architecture of Waiting (Complete · Scenes 1–4)</span>
+              <span>Chapter 8 · The Architecture of Waiting (Locked · Scenes 1–5)</span>
             </div>
             <div className="flex flex-wrap items-center gap-2 font-mono text-xs">
               <span className="px-2.5 py-1 rounded-md bg-amber-950/60 border border-amber-800/60 text-amber-300 flex items-center gap-1.5">
                 <Clock className="w-3.5 h-3.5" />
-                <span>Early March 2005 · 5:35 PM – 8:05 PM</span>
+                <span>Early March 2005 · ~5:45 PM – 7:15 PM</span>
               </span>
               <span className="px-2.5 py-1 rounded-md bg-emerald-950/60 border border-emerald-800/60 text-emerald-300 flex items-center gap-1.5">
                 <ShieldCheck className="w-3.5 h-3.5" />
-                <span>Ch. 7 &amp; Ch. 9 Seams Locked</span>
+                <span>Ledger Locked · Redraft v1</span>
               </span>
               <button
                 onClick={() => setIsScribbleHubModalOpen(true)}
@@ -109,10 +124,10 @@ export default function Chapter8Studio() {
 
           <div className="space-y-2.5 max-w-4xl">
             <h1 className="text-2xl sm:text-3xl font-serif text-stone-100 tracking-tight">
-              Chapter 8 — The Architecture of Waiting (Live Draft)
+              Chapter 8 — The Architecture of Waiting (Locked Ledger Redraft)
             </h1>
             <p className="text-sm text-stone-300 leading-relaxed font-sans">
-              Rewritten from the ear first under the Five Core Laws of Living Prose: bare nouns, selective perception, zero self-narration, live real-time booth friction without time-skips, and quiet 2005 canon gravity leading straight onto the cold street toward the crossing.
+              Audited Pass 1 + Pass 2 (Scenes 1–5) archived in The-Ledger: apartment vacuum &amp; untouched tea (Scene 1), Soma-belt night walk (Scene 2), Noguchi-san&apos;s kissaten &amp; deadpan &ldquo;Hai.&rdquo; (Scene 3), Ryoji &amp; Kenta&apos;s shutter-key errand &amp; &yen;500 coin (Scene 4), and stepping out toward the elevated overpass straight into Chapter 9 (Scene 5).
             </p>
           </div>
 
@@ -128,7 +143,7 @@ export default function Chapter8Studio() {
             >
               <BookOpen className="w-3.5 h-3.5" />
               <span>
-                Complete Manuscript ({CHAPTER_8_METADATA.wordCount.toLocaleString()} words · Scenes 1–4)
+                Locked Manuscript ({CHAPTER_8_METADATA.wordCount.toLocaleString()} words · Scenes 1–5)
               </span>
             </button>
             <button
@@ -140,12 +155,12 @@ export default function Chapter8Studio() {
               }`}
             >
               <Layers className="w-3.5 h-3.5" />
-              <span>Light Zones &amp; Ch. 9 Handoff Audit</span>
+              <span>Continuity &amp; Ch. 9 Overpass Audit</span>
             </button>
           </div>
         </div>
 
-        {/* TAB 1: COMPLETE MANUSCRIPT */}
+        {/* TAB 1: LOCKED MANUSCRIPT */}
         {activeTab === 'manuscript' && (
           <div className="space-y-6">
             <div className="p-6 rounded-2xl border border-amber-500/35 bg-gradient-to-br from-[#17130b] via-[#101015] to-[#0a0a0f] space-y-4">
@@ -154,7 +169,7 @@ export default function Chapter8Studio() {
                   <div className="flex flex-wrap items-center gap-2.5">
                     <span className="px-2.5 py-0.5 rounded text-xs font-mono font-semibold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 flex items-center gap-1.5">
                       <CheckCircle2 className="w-3.5 h-3.5" />
-                      <span>Complete · Scenes 1–4</span>
+                      <span>Locked · Scenes 1–5</span>
                     </span>
                     <span className="px-2 py-0.5 rounded text-[11px] font-mono font-semibold bg-stone-900 text-stone-300 border border-stone-800">
                       Author: {CHAPTER_8_METADATA.author}
@@ -177,8 +192,24 @@ export default function Chapter8Studio() {
                     <span>Copy for Scribble Hub</span>
                   </button>
                   <button
+                    onClick={() => handleCopy('ch8_pass1_text', CHAPTER_8_PASS1_TEXT)}
+                    className="px-3 py-2 rounded-lg bg-stone-900 hover:bg-stone-800 border border-stone-800 text-stone-300 text-xs font-mono transition-colors flex items-center gap-1.5 cursor-pointer"
+                  >
+                    {copiedId === 'ch8_pass1_text' ? (
+                      <>
+                        <Check className="w-3.5 h-3.5 text-emerald-400" />
+                        <span className="text-emerald-400">Copied Pass 1</span>
+                      </>
+                    ) : (
+                      <>
+                        <Copy className="w-3.5 h-3.5" />
+                        <span>Copy Pass 1</span>
+                      </>
+                    )}
+                  </button>
+                  <button
                     onClick={() => handleCopy('ch8_pass2_text', CHAPTER_8_PASS2_TEXT)}
-                    className="px-3.5 py-2 rounded-lg bg-amber-950/70 hover:bg-amber-900/70 border border-amber-800/70 text-amber-200 text-xs font-mono transition-colors flex items-center gap-2 cursor-pointer"
+                    className="px-3 py-2 rounded-lg bg-amber-950/70 hover:bg-amber-900/70 border border-amber-800/70 text-amber-200 text-xs font-mono transition-colors flex items-center gap-1.5 cursor-pointer"
                   >
                     {copiedId === 'ch8_pass2_text' ? (
                       <>
@@ -188,7 +219,7 @@ export default function Chapter8Studio() {
                     ) : (
                       <>
                         <Copy className="w-3.5 h-3.5" />
-                        <span>Copy Pass 2 (Scene 4)</span>
+                        <span>Copy Pass 2</span>
                       </>
                     )}
                   </button>
@@ -214,7 +245,7 @@ export default function Chapter8Studio() {
               <div className="p-3.5 rounded-xl bg-amber-950/30 border border-amber-800/50 flex items-center gap-2.5 text-xs font-mono text-amber-200">
                 <Sparkles className="w-4 h-4 text-amber-400 flex-shrink-0" />
                 <span>
-                  <strong>Ear-First Live Draft Synced:</strong> 2,912 words in unbroken real time — bare nouns, selective attention, zero psychological self-narration, authentic kissaten bill-slip checkout, and direct handoff to Chapter 9.
+                  <strong>Ledger Redraft v1 Synced Verbatim:</strong> {CHAPTER_8_METADATA.wordCount.toLocaleString()} words across Scenes 1–5 — italics locked on <em>1044</em>, <em>kan-kan-kan</em>, and <em>clack</em>, plain roman internal pivots, four <code>***</code> dividers, and direct overpass handoff into Chapter 9.
                 </span>
               </div>
 
@@ -224,9 +255,9 @@ export default function Chapter8Studio() {
                   <span className="text-stone-500 text-[11px] uppercase mr-1">View:</span>
                   {(
                     [
-                      { id: 'all', label: 'All Scenes (1–4)' },
+                      { id: 'all', label: 'All Scenes (1–5)' },
                       { id: 'pass1', label: 'Pass 1 (Scenes 1–3)' },
-                      { id: 'pass2', label: 'Pass 2 (Scene 4)' },
+                      { id: 'pass2', label: 'Pass 2 (Scenes 4–5)' },
                     ] as const
                   ).map((opt) => (
                     <button
@@ -286,7 +317,7 @@ export default function Chapter8Studio() {
                         {sec.wordCount.toLocaleString()} words · {sec.eventAnchors}
                       </span>
                     </div>
-                    <p className="text-xs text-stone-400">{sec.subtitle}</p>
+                    <p className="text-xs text-stone-400">{renderInlineItalics(sec.subtitle)}</p>
                   </div>
 
                   <div className="space-y-4 pt-2">
@@ -300,7 +331,7 @@ export default function Chapter8Studio() {
                         </div>
                       ) : (
                         <p key={pIdx} className="leading-relaxed">
-                          {para}
+                          {renderInlineItalics(para)}
                         </p>
                       )
                     )}
@@ -311,17 +342,17 @@ export default function Chapter8Studio() {
           </div>
         )}
 
-        {/* TAB 2: LIGHT ZONES & CH. 9 HANDOFF AUDIT */}
+        {/* TAB 2: CONTINUITY & CH. 9 HANDOFF AUDIT */}
         {activeTab === 'audit' && (
           <div className="space-y-6">
             <div className="p-6 rounded-2xl border border-stone-800 bg-[#0d0e13] space-y-4">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-stone-800 pb-3">
                 <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-amber-400">
                   <AlertOctagon className="w-4 h-4" />
-                  <span>Complete Chapter 8 Optical &amp; Behavioral Trap Audit</span>
+                  <span>Locked Ledger Redraft v1 Continuity &amp; POV Audit</span>
                 </div>
                 <span className="text-xs font-mono text-emerald-400">
-                  Kitchen White &rarr; Sodium &rarr; Tungsten &rarr; 8:05 PM Sodium Street
+                  5:45 PM Kettle &rarr; Noguchi-san&apos;s Kissaten &rarr; 7:15 PM Overpass
                 </span>
               </div>
 
@@ -336,7 +367,7 @@ export default function Chapter8Studio() {
                       <span>{chk.label}</span>
                     </div>
                     <p className="text-xs text-stone-300 leading-relaxed font-sans">
-                      {chk.detail}
+                      {renderInlineItalics(chk.detail)}
                     </p>
                   </div>
                 ))}
@@ -346,20 +377,20 @@ export default function Chapter8Studio() {
             <div className="p-5 rounded-2xl border border-emerald-500/30 bg-emerald-950/15 space-y-2.5">
               <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-emerald-300">
                 <Lamp className="w-4 h-4" />
-                <span>Same-Night Chapter 9 Opening Handoff (~8:05 PM · 4/4 Locked)</span>
+                <span>Chapter 9 Opening Handoff (~7:15 PM · 4/4 Locked)</span>
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-mono text-stone-300">
                 <div className="px-3 py-2 rounded-lg bg-stone-950/70 border border-stone-800/80">
-                  1. Cold 4&deg;C orange sodium glare over damp bitumen
+                  1. Right pocket: zippered shutter-key pouch, brass key &amp; silent flip phone
                 </div>
                 <div className="px-3 py-2 rounded-lg bg-stone-950/70 border border-stone-800/80">
-                  2. Youth 1&apos;s bleached hair collapsed to burnt-orange straw ahead
+                  2. Left pocket: black leather wallet &amp; folded caf&eacute; napkin directions
                 </div>
                 <div className="px-3 py-2 rounded-lg bg-stone-950/70 border border-stone-800/80">
-                  3. Youth 2 half a pace off Ira&apos;s right shoulder, dead Panasonic in pocket
+                  3. Subtle seam anomalies: sharp still-air chill &amp; off-angle shutter shadow
                 </div>
                 <div className="px-3 py-2 rounded-lg bg-stone-950/70 border border-stone-800/80">
-                  4. Internal bargain: &ldquo;Two blocks. Keep it quiet. Peel off at the main intersection.&rdquo;
+                  4. Walking alone toward the elevated overpass (&ldquo;Drop the key, turn around.&rdquo;)
                 </div>
               </div>
             </div>
@@ -367,7 +398,7 @@ export default function Chapter8Studio() {
             <div className="p-4 rounded-xl bg-stone-950/70 border border-stone-800 flex items-center gap-2.5 text-xs font-mono text-stone-400">
               <Compass className="w-4 h-4 text-amber-400 flex-shrink-0" />
               <span>
-                Synced directly into <strong>Chapter &amp; Draft Studio</strong> and <strong>Investigation &amp; Search</strong> via <code className="text-stone-300">data/ledger-chapters.json</code> (<code className="text-amber-300">soma08livedraftv1</code>).
+                Synced directly into <strong>Chapter &amp; Draft Studio</strong> and <strong>Investigation &amp; Search</strong> via <code className="text-stone-300">data/ledger-chapters.json</code> (<code className="text-amber-300">soma08redraft20261204v1</code>).
               </span>
             </div>
           </div>

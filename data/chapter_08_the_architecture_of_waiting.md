@@ -1,173 +1,175 @@
 # Chapter 8 — The Architecture of Waiting
 
-The kettle hit a boil with a loose rattle of its lid, loud enough to make the six-tatami room feel like a closet.
+The low hum under the kettle thickened into a steady rumble, and then the loose aluminum lid began to chatter against the rim.
 
-I got up, turned the gas off, and dropped a tea bag into a mug. The fluorescent strip over the sink made everything look a shade too bright—the chipped morning cup still waiting by the faucet, the pale ring of lime on the steel, the faint water stain along the ceiling seam. I filled the mug almost to the rim and carried it back to the low table.
+I pushed up off the edge of the folded futon and stepped into the pale strip of light above the sink. The bare fluorescent tube buzzed at the edge of hearing, flattening the stainless counter, the yellow water stain along the plaster seam, and the chipped morning coffee mug still waiting beside the faucet. I turned the plastic burner dial back until the gas ring snapped out. Steam rose thick and white from the spout as I dropped a tea bag into a clean stoneware mug and poured boiling water nearly to the brim. I set the mug down right beside the chipped morning one and stood there for a second with one hand still resting on the kettle handle.
 
-The blue plastic placard marked *1044* was still sitting on top of the brown envelope. I moved it aside and slid the transfer file halfway out.
+Through the narrow doorway, the six-tatami room sat dim and still. On the low wooden table, the blue plastic placard stamped *1044* lay square on top of the examination slip and the brown transfer envelope. Inside that envelope sat two pages of neat transfer credits, crisp red stamps, and a sponsor office line with a ward code—everything verified, everything accounted for, and not a single personal note anywhere in the fold. Ten minutes ago I had walked through the front door and said I'm back to an empty hallway, and the plaster walls had handed the words right back to me.
 
-*Overseas Transfer / Independent Curriculum.* Neat columns of course equivalencies, crisp red stamps lined up straight in their boxes, and down at the bottom of the guarantor page, a municipal fiduciary office with a ward number and an afternoon phone extension. No parent's name cramped into the margin. Just an office somewhere across town that wired the rent on the twenty-fifth and signed off on whatever school form landed on its desk.
+All day there had been a next mark to hit. The early train, the steep approach road, the proctor's silver watch, the booklets moving down the aisles, the ride home over the river bridge. Now the kettle was silent, the registered post wouldn't reach the lobby boxes until Friday morning, and the room had four full days of open floor waiting for me to sit down on it.
 
-Friday morning was four days away.
+If I carried that mug back to the futon, I knew exactly how the next three hours would go. I would drink half the tea, let the rest go lukewarm beside my knee, stare at the ceiling seam until nine, and tell myself I'd sort out dinner in ten minutes until the shops shut.
 
-All day there had been a next thing—the train, the hill, the proctor's watch, the exam sheets, the ride home. Now the kettle was quiet and nobody in the city needed me to stand up until the mail reached the lobby boxes at the end of the week.
+Twenty minutes outside. Just walk down toward the station, see what stays open past six, learn which streets cut back toward the apartment before Friday.
 
-The tea went dark in the mug, curling thin steam up past my knuckles. I looked at it for a few seconds, then stood up and reached for my coat on the wall hook.
+I cut the thought off before it could start arguing with itself and stepped into the narrow entry. I grabbed my brass apartment key off the shelf, pulled the heavy charcoal duffel coat down from the wall hook, and checked both deep pockets—my worn black leather wallet still sitting on the left from the exam, and my silver Panasonic flip handset on the right, scratched along the hinge and dead silent, with no saved numbers and no calls coming in. I dropped the brass key in beside the phone.
 
-By the door, I checked my wallet, tucked the folded paper transit map into the inside pocket, and dropped the dead silver flip phone into my right pocket without thinking about it. The knit gloves stayed next to the keys on the shoe cabinet. I didn't touch the wooden toggles down the front of the coat.
-
-The steel door clicked shut behind me with the kitchen light still burning over the sink and the full mug cooling on the table.
+Behind me, steam still curled up off the untouched mug under the burning kitchen tube. I didn't switch the light off. I shrugged the coat over my shoulders, stepped into my leather lace-ups in the cold genkan, and left the wooden toggles unfastened down the front. The steel door pulled shut behind me with a heavy click, and the hallway dropped away.
 
 ***
 
-Outside, the street was cold and dry under the orange lamps, the sky clear above the power lines. Up ahead the damp road caught the sweep of headlights in long smears before going dull again behind each car.
+My leather heels rang dull and metallic all the way down the exterior iron stairs. At the bottom, the narrow two-lane road stretched away without a sidewalk, marked only by scuffed white lines along the curb. Across the intersection, the dry cleaner's steel shutter—pulled halfway down when I walked home at dusk—now stood locked all the way to the pavement.
 
-Air slipped right inside my open coat and found my collarbone. I shoved my bare hands into my pockets—my knuckles brushed the stiff map on the left, the cold metal of the dead phone on the right—and walked toward the station road.
+The early-March air sat sharp and clear, cold enough to slip straight inside my open duffel coat and find the collar at my throat. I buried both bare hands in my pockets, my right knuckles resting against the cold metal hinge of the flip phone, and started toward the station.
 
-Halfway down the third block I realized I was counting lampposts under my breath. Four, five, six, past the shuttered dry cleaner and a row of dark garden walls. Counting concrete poles in four-degree air like I was getting paid by the block. I let out a short breath through my nose, hit seven anyway, and stopped.
+On either side of the road, stained concrete apartment blocks and shuttered two-story neighborhood shops squeezed the night narrow. Dense concrete utility poles leaned slightly toward the street, tangled black cables slicing hard lines across the dark sky. The uneven orange streetlights washed the damp asphalt in copper pools; straight underfoot the road looked matte and gritty, while thirty yards ahead, the glare and the red taillights of a passing sedan stretched out across the wet surface into long, broken ribbons before closing back into dark stone behind the bumper.
 
-At the corner crossing, a convenience store threw a bright white square across the sidewalk. Through the glass I could see the coffee warmer glowing orange behind the registers and rows of plastic-wrapped rice balls stacked neat under the ceiling lights. Thirty seconds and I'd have a hot can in my hand and warm air around my ribs.
+With walls and rolled metal shutters pressing close on both sides, every small sound bounced back sharp. The scrape of my soles over damp grit carried twice as far as it should have. A bicycle rattled past from behind, its dry chain ticking rhythmically until the rider turned off into a dark side street. Then the road went quiet again except for the low hum of a drink vending machine tucked into a recessed doorway ahead.
 
-I stayed on the curb and kept going past the crosswalk.
+As I passed its bright white-blue panel, the glare spilled across the concrete and briefly caught the forest-green and pale-gold edge of a stray strand of hair over my left shoulder before the orange dark took it back.
 
-Half a block past the white glare, the road narrowed between dark storefronts and turned quieter. Down a side lane smelling faintly of woodsmoke, yellow light leaked through steamed-up sliding glass beside a weathered board painted for coffee.
+In the quiet past the machine, the clear cold air opened out overhead. Far beyond the low tiled roofs, the long metallic rush of a commuter train rolled across a steel river bridge, followed a beat later by the faint *kan-kan-kan* of a level crossing two blocks away, carrying over the dark houses before dying out into the chill.
 
-I pushed the door open and stepped inside.
+At the next corner, a neighborhood convenience store cut a wide white rectangle out of the dark block. Through the plate glass, bright overhead tubes lit neat rows of plastic-wrapped rice balls, warm canned coffee stacked behind orange glass doors, and a clerk leaning over a register. Warm air and a hot meal sat ten steps away through an automatic door. I kept my hands buried in my coat pockets, let the white glare slide past my shoulder, and stayed on the road.
 
-***
+Half a block past the crossing, I turned off into a narrower concrete-walled side lane where the orange lamps grew sparser. Ahead on the left, a weathered cream lantern hung beside a narrow sliding door of dark wood and frosted glass. Beneath the wood rail, warm yellow light blurred thickly through a lower window fogged white with condensation.
 
-A brass bell clattered over the frame. Warm air hit my face all at once, thick with dark roast and old smoke.
-
-After the white kitchen tube and the orange street, the place felt almost underground. Low lamps hung deep over the booths, keeping the light tight on the tabletops while the corners and walls dropped away into brown shadow. Behind the counter, a woman in her fifties stood watching a glass coffee siphon bubble over a small flame, the lower light catching her rolled white sleeves and forearms while her eyes stayed in shadow. Two booths away, an older man sat buried behind an evening paper, a slow thread of cigarette smoke climbing past the edge of the page toward the dark ceiling.
-
-Neither of them gave me more than a glance.
-
-I took the corner booth furthest from the door, left my coat on, and opened the menu card. Seven lines: house blend, kilimanjaro, café au lait, thick toast, ham sandwich, napolitan, cream soda.
-
-I had walked out of a heated room into four-degree air without stopping to think, crossed four blocks without looking at a map, and come in here on impulse. Now I sat staring at seven words for half a minute, unable to pick coffee or toast. The clock behind the counter ticked on through the quiet.
-
-Slippers whispered across the wood. The woman set a glass of cold water and a hot rolled towel on the table, her dry knuckles catching the lamp as she let go.
-
-In my head, the whole thing played out before she even spoke—she'd look at the big coat and the long hair over my collar, figure out I was sixteen and wandering around alone after dark, and ask if I wanted hot milk or cocoa instead.
-
-My hand lifted the water glass and set it back on the coaster without a rattle. My voice came out flat and dry.
-
-"House blend and the thick toast set, please. Black."
-
-It came out clipped, a notch too formal for a neighborhood coffee shop, like I was ordering at a train window. Above the pool of light, her chin paused for half a beat, the corner of her mouth softening just enough to catch the glow.
-
-"Black blend and toast," she said in an easy, unhurried voice. She took the menu and went back to the siphon.
-
-Five minutes later she set down a thick cream cup of coffee, a plate with two fat halves of buttered toast cut on the diagonal, and a small plastic bill slip face-down beside the ashtray.
-
-I wiped the cold off my palms with the hot towel and wrapped both hands around the cup. The heat sank straight into my fingers. No pulse in my ears, no tight throat, nobody asking questions. I leaned back into the booth and lifted the cup to take my first sip.
-
-Behind me, the brass bell rattled hard against the door rail, and cold air swept straight across my ankles.
+I paused a step short of the glass, cold air biting at my ears, and slid the door open.
 
 ***
 
-Two voices came in right behind the draft, loud enough to knock the quiet sideways without quite shouting. Behind the counter, the woman's hand paused for a second beside the siphon. Two booths down, the older man's newspaper shifted half an inch and stayed up.
+The timber frame shut behind me, and the street dropped straight down to a muffled wash.
 
-The two guys didn't stop by the front tables. They cut straight down the narrow aisle and dropped into the booth directly across from mine, bringing the faint sweet smell of canned liquor on cold jackets.
+Heat met my face all at once—heavy, slow warmth carrying roasted coffee beans, toasted bread, damp wool, and the stale sweetness of old cigarette smoke. The room sat low under yellowed ceiling tiles and dark wood paneling, lined with narrow tables and worn burgundy vinyl booths. Low amber pendant lamps hung deep over the booths and the counter, pooling light strictly onto the wood and porcelain while the upper corners of the room stayed dark.
 
-The one facing me was nineteen or twenty, lean, with bleached ash-brown hair hanging shaggy over his ears and dark roots showing under the booth lamp. He dropped a soft pack of Mild Seven onto the table, then clacked a flip phone shut beside it. Across from him sat a broader guy in an oversized dark track jacket and a mesh cap pulled low enough that only his jaw and heavy hands came into the light.
+Behind the narrow counter stood a compact, sturdy woman in her late fifties with salt-and-pepper hair pulled tight into a low bun. Her dark sweater sleeves were pushed up to her forearms, one hand resting beside a folded damp cloth while a glass coffee siphon bubbled gently over a small amber flame. She glanced over as the door closed, measured me for half a second without a flicker of surprise, and went right back to watching the flame.
 
-The woman brought water and towels. The shaggy-haired one ordered two hot blends with extra sugar and tried a grin on her that she didn't bother answering; the guy in the cap didn't say a word.
+Near the steamed front window sat the only other customer, an older man in a dark wool overcoat seated side-on to the lane. Passing headlights skimmed pale gold across the fogged glass behind his outline, catching the slow curl of cigarette smoke lifting past his folded evening paper beside a cooling small cup. He didn't look up from the print.
 
-I took a sip of my coffee—hot, bitter, ordinary—and set the cup down.
+I took the far corner booth away from the door, slid across the cool vinyl, and kept my unbuttoned duffel coat on over my shoulders. A short laminated menu stood wedged beside the brass napkin holder. I pulled it out and set it flat under the amber pendant.
 
-"Hey," the shaggy-haired one called across the aisle before my fingers even left the handle. He had hooked an elbow over the back of his seat, smiling like we'd missed the same train together. "Waiting on someone, or hiding out from the cold?"
+Hot blend. Iced coffee. Café au lait. Thick toast. Ham toast. Napolitan. Cream soda.
 
-"No," I said.
+My eyes went down the seven lines, then back up to the top, then paused somewhere between blend and toast. Half a minute slipped past while the small flame hissed under the siphon across the room. Sitting in the quiet warmth made my head go slightly blank.
 
-The room stayed quiet for half a beat except for the bubble of the glass siphon. Then he let out a short laugh and tapped his knuckles on the table.
+Just pick coffee and bread. You walked all the way out here to sit down, not stare at laminated plastic like you can't read.
 
-"Whoa," he said, glancing at the mesh cap across from him. "Didn't know we walked into a bank. *No.* Listen to that."
+I ran the phrasing through my head twice, trimming it down so I wouldn't stumble over polite endings or sound like a lost teenager who had wandered into an adult smoking room by mistake. Keep it short. Sound like you've ordered at a counter a hundred times.
 
-My jaw tightened a fraction. One syllable, and he already knew nobody was walking through that door to sit across from me.
+Soft footsteps crossed the worn timber floorboards. The woman stepped up beside my booth carrying a chilled glass of water and a warm rolled damp towel on a small tray. She hadn't even finished lowering the glass to the wood—her mouth wasn't open yet—when I jumped half a beat ahead of her.
 
-"Coat's huge on you, though," he said, propping his chin on his palm. A thin wallet chain glinted above his knee as he shifted. "Older brother's? Looks warm as hell. Better than this thing." He tugged at his open jacket, then nodded vaguely at the dark hair tucked over my collar. "Rare to see hair that long around this station. You in a band or what? Practice get out late?"
+I lifted my gaze straight to hers, held steady without blinking, and fired the line out in a voice that came out light and completely flat, as if we were closing a deal across a desk.
 
-"No," I said again, quieter.
+"Hot blend. Black. Thick toast, please—no sugar."
 
-"Man of few words." He grinned, looking over at his friend again. "See? Told you this neighborhood's full of weirdos. Hey—you go to that high school up the hill? Or you just skip out on cram school to drink black coffee in the dark?"
+Her hand stopped two inches above the tabletop with the water glass still pinched in her fingers.
 
-In my head, every answer I reached for broke before it reached my tongue. Tell him to leave me alone, and he'd put both hands up laughing—*relax, man, just talking*—making me look touchy in front of a silent room. Try to joke back in Japanese and I'd trip over the rhythm in two seconds flat. So I stayed quiet and kept looking straight across the aisle.
+For a fraction of a second, nothing moved under the low pendant. She tilted her chin down a millimeter and looked straight at me over the top rim of her brass half-frame glasses, her face giving nothing away.
 
-My hand stayed still on the warm porcelain. My face didn't heat up. I didn't look down at the toast or glance toward the door.
+"Hai."
 
-Across the aisle, his grin hung half a second too long.
+She set the chilled water glass down on the coaster, placed the warm towel beside it, and turned straight back toward the glowing amber siphon behind the counter.
 
-He sat back an inch off his elbow, looking me over again, then threw a quick sideways glance at the guy in the mesh cap.
+I let out a slow breath through my nose and leaned back against the burgundy vinyl, peeling the warm damp towel open to rub the street chill out of my palms. Clean. Didn't stutter. Handled it like a local. Not a single awkward pause, no asking if I was sure about black coffee, no extra questions.
 
-"Huh," he muttered, genuinely amused now. "Didn't even flinch. Just staring right back at me."
+Five minutes later, she returned without a word and set down a thick cream porcelain cup of dark coffee beside a small plate holding two fat halves of golden buttered toast cut on the diagonal, steam still rising from the melted butter. She tucked a narrow paper bill slip under the edge of the saucer and drifted back behind the dark counter to wipe the wood beside the siphon.
 
-Under the cap brim, the bigger guy let out a low grunt through his nose and nudged his water glass half an inch across the wood.
-
-The shaggy-haired one slid straight out of his booth before I could open my mouth. Two steps across the floorboards and his elbow landed on the outer corner of my table, bringing his Mild Seven pack and flip phone with him. A second later, the guy in the cap stood up without a word, drifted across the aisle, and dropped onto the outer edge of the bench facing me. He rested a thick sleeve along the red-velvet divider, his shoulder angled just far enough into the walkway to cut the lane toward the door in half.
-
-Two booths up, the man behind the newspaper raised his cigarette and let a thin trail of smoke drift up into the dark without lowering the page. Behind the counter, cups clinked softly.
-
-Nobody had touched me. Nobody had even raised a voice. Standing up right now and squeezing past someone's knee in front of the woman at the counter felt worse than waiting five minutes for them to get bored and leave.
-
-I picked up a half of toast, bit into the warm crust, and chewed.
-
-"Hey, pass me a light," the shaggy-haired one said to his friend, tapping a cigarette out of the soft pack. The guy in the cap fished a plastic lighter from his pocket and slid it across the wood without looking up. Smoke curled up into the low lamp shade. "Gotta hand it to you, though—most high-school kids around here look ready to bolt if you even ask 'em the time. What's your name?"
-
-"Ira," I said, after a beat.
-
-"Ira? Foreign mix?" He squinted through the smoke, leaning his shoulder back against the vinyl. "Huh. Fits the hair. We're supposed to meet Daiki over by the south crossing—guy owes me two thousand yen from Tuesday and keeps pretending his phone died. You know that old arcade past the tracks? Next to the pachinko place?"
-
-"I know the crossing," I said.
-
-"Yeah, right past the barrier." He blew smoke sideways away from the booth and tapped ash into the glass tray between us. "Swear to god, the bastard's gonna duck into the station if we're late. Hey, what time you got?"
-
-He didn't wait for an answer; he flipped his phone open, squinted at the blue light, and let out a groan. "Seven-fifty already. Man, those coffees taking forever?"
-
-As if on cue, the woman came down the aisle carrying two cream mugs on a tray. She didn't blink at them having moved into my booth; she set both sugared blends down beside the ashtray, dropped their bill slip onto the corner of the wood, and walked straight back to the counter.
-
-The shaggy-haired one took a fast gulp, hissed at the heat, and shoved the mug an inch away. "Ow—scalding. You live near the station, Ira, or up toward the hill?"
-
-"Near the station," I said.
-
-"Same way we're going, then." He glanced across at his friend, who was already blowing across the rim of his mug and taking two long swallows without flinching at the temperature. "Look at him—throat like cast iron. Hey, slow down, we got ten minutes."
-
-The guy in the cap set his mug down half-empty and stared at the wood between his elbows. A silver chain caught a small glint of light at his throat when he shifted.
-
-I finished the second half of my toast and wiped the butter off my thumb with a paper napkin. My coffee was down to the last dark inch at the bottom of the cup.
-
-"Seriously, though, what's with the dead face?" the shaggy-haired one asked, half-laughing as he crushed his cigarette out in the ashtray. "You get dumped or fail a test or something? You look like you've been sitting in an office all day."
-
-"Took an exam," I said.
-
-"Oh, shit—entrance exam?" He whistled low and shook his head. "Rough. No wonder you're drinking that stuff black. I barely made it through middle school without getting kicked out of math."
-
-His phone buzzed twice on the table, rattling dull against the lacquer. He flipped it open, read half a line in the pale glow, and snapped it shut.
-
-"Crap, Daiki's already at the barrier," he said, sweeping his cigarettes and phone back into his jacket pockets and snatching their bill slip off the wood as he stood. He looked down at my empty plate and cold cup. "Come on, man—since you're finished anyway and going toward the station, walk two blocks with us. Quick stop past the crossing, then you're right on the main road."
-
-The guy in the cap was already on his feet, heading straight to the coat hooks by the exit without looking back.
-
-*No, I'm staying here another ten minutes.*
-
-The words sat right behind my teeth and went nowhere. My plate was empty. My cup was cold. Sitting still in an empty booth purely to avoid walking two blocks down a public street looked pathetically obvious.
-
-I picked up my plastic bill slip and stood.
-
-At the counter, the shaggy-haired one slapped a crumpled thousand-yen bill onto the rubber tray, pocketed his coins without counting them, and stepped aside to wait by the door. I handed my own slip over under the low bulb. The woman named the price in her quiet voice and dropped my change into the blue tray. I put the coins back in my wallet and nodded once. Her eyes stayed in shadow under her brows as she wiped the tray dry.
-
-Two steps away by the hooks, the guy in the cap already had his palm flat on the sliding glass door, holding it open half a beat before I even reached the mat. Cold air rolled in across my shoes. Neither of them told me to hurry. Neither of them reached for my sleeve or blocked the counter. The open door just sat there waiting, and making a scene three feet from the woman's register felt impossible.
-
-My pulse hadn't sped up once. My hand slid the wallet back into my coat without shaking, and I stepped out through the open glass into the dark.
+I took a slow bite of hot toast, then wrapped both cold hands around the warm porcelain cup and let the heat work into my fingers. Across the quiet room, the man by the fogged window turned a creased column of his evening paper with a dry rustle behind his thin ribbon of smoke, while passing headlights skimmed once more across the misted glass.
 
 ***
 
-The warm lamp light cut off behind the door, and orange streetlamps took over the road.
+The sliding glass door scraped hard along its rail, and a sharp wedge of cold air swept straight across the floor.
 
-Cold air hit my face straight off the damp asphalt. Under the pole by the corner gutter, the bleached ash-brown hair the shaggy-haired guy had worn inside turned dull orange-brown at once, his dark roots vanishing into his collar. He shoved his hands into his pockets and started walking half a step ahead, still talking over his shoulder about whether his buddy was going to try paying him back in hundred-yen coins.
+Two guys came in ahead of the traffic noise before the frame rattled shut again, bringing the smell of cold nylon and cheap highballs into the warm room. The louder one muttered something about his ears freezing off, shook out his collar, and dropped straight into the booth facing mine across the narrow aisle. He was wiry, maybe twenty, his cheeks flushed bright from drinks and the wind, grown-out dyed brown hair hanging shaggy around his ears under the low lamp. His open olive flight jacket flared wide over the top of the burgundy vinyl as he sprawled diagonally across the bench.
 
-Half a pace off my right shoulder, the guy in the mesh cap fell into step without a sound, his dark jacket swallowing the streetlamp glow until only the pale stripe down his sleeve moved beside me.
+The other guy followed without saying a word and slid onto the opposite side of their booth. He was tall and heavy through the shoulders, wearing a thick charcoal canvas parka that took up two-thirds of the seat, a dark knit beanie pulled low enough that the hanging pendant kept a flat band of shadow across his eyes. He laid both thick hands flat on his thighs and didn't fidget once. Even seated, his broad shoulder angled out into the narrow aisle between our booths.
 
-I buried my bare hands deep inside my unbuttoned coat, fingers brushing the cold edge of the dead phone, and watched the smeared reflections stretch out down the road ahead.
+Behind the counter, the owner didn't hurry. She brought over two water glasses and two warm towels, set them down without a glance at me, and took the wiry guy's loud order—"Noguchi-san, two hot coffees"—before walking straight back to her glass siphon. By the steamed front window, the older man never lifted his head from his evening paper.
 
-Two blocks. Keep it quiet. Peel off at the main intersection.
+"Man, that wind's stupid," the wiry one said, fishing a clamshell flip phone out of his pocket and snapping it shut against the edge of the table. *Clack.* "Two blocks from the station and my fingers are already stiff."
+
+"Should've gone straight home," the guy in the beanie said. His voice was low, flat, and bored. He hadn't looked up from his water glass.
+
+"Yeah, well, Kenichi's gonna be up my ass if I don't drop that key off before morning," the wiry one grumbled, digging a crushed soft pack of Seven Stars out of his jacket. He shook a cigarette loose and tapped the filter against his thumbnail without lighting it. "You know how he gets. One morning he has to unlock the side shutter himself and suddenly I'm the worst cousin in Kanagawa. You want to walk up past the canal in this?"
+
+"Your cousin," the guy in the beanie said.
+
+"Real helpful, Kenta. Appreciate the support."
+
+The wiry one—Ryoji—let out a dramatic sigh, leaned back until the vinyl creaked, and let his eyes wander out of sheer restlessness across the dim aisle. They caught on my oversized charcoal duffel coat, slid past the dark hair pulled low over my left collarbone, and landed on the thick cream cup of black coffee in my hands.
+
+He grinned, propped his forearm on the back of his bench, and leaned half his weight into the aisle toward my table.
+
+"Whoa—heavy coat for a kid," he called across the narrow space, pointing the unlit Seven Stars loosely at my cup. "You waiting on a client or just really hate the weather?"
+
+My shoulders didn't move, though inside my head everything scrambled for a safe, forgettable sentence that wouldn't invite a second question. Just loud local guys blowing off steam. Finish the cup. Don't make it weird.
+
+I took half a second before turning my face toward him. I lowered my porcelain cup onto the saucer without a clink. My hands stayed completely still beside the plate.
+
+"Just walking," I said.
+
+My voice came out light and clear and dead flat.
+
+Ryoji snapped his flip phone shut against the wood again—*clack*—his grin stretching wider as he shifted an inch closer across the aisle.
+
+"Just walking, he says," Ryoji told Kenta, flicking his unlit cigarette toward me. "Drinking black coffee in a dark corner like a retired detective. You even old enough to stay out past seven?"
+
+I left my hands resting beside the saucer and didn't smile back. Saying yes sounded defensive; telling him to mind his own booth felt like throwing a match onto boredom. Behind the counter, glass clinked softly as Noguchi-san poured hot water over dark grounds. Passing headlights slid pale across the misted window behind the regular's outline.
+
+Without raising his eyes from his water glass, Kenta spoke again, still flat and unhurried. "Drop it, Ryoji. You're already an hour late."
+
+"I'm not an hour late, I'm like forty minutes late," Ryoji shot back, waving the cigarette. "Besides, if I walk up to his front door smelling like two lemon sours, he's gonna stand on the porch lecturing me for twenty minutes in the freezing cold. I don't need that tonight."
+
+He slouched back, opened his flip phone, glanced at the time, and snapped it shut again. Across the table from him, Kenta wrapped both big hands around his water glass and waited in complete stillness, the overhead lamp holding the same dark shadow across his brow.
+
+Ryoji's eyes flicked back across the aisle to my face, paused on my heavy coat and my half-empty plate, and lit up with the lazy grin of somebody who had just spotted a shortcut.
+
+"Wait a second," Ryoji said. He pushed himself half out of his own seat and leaned an elbow straight onto the outer corner of my narrow table, far too close, the sweet stale smell of canned liquor riding in ahead of his sleeve. "You live around here, right? Or at least know the station road?"
+
+"Near the station," I said, keeping it to three words.
+
+"Perfect." Ryoji dug into his inner jacket pocket and dropped a small zippered vinyl pouch onto the dark wood between us. Heavy metal shifted inside the vinyl with a dull clink. He tugged a paper napkin out of the holder beside my saucer, fished a cheap plastic pen from his pocket, and started scribbling crooked lines across the paper with quick, sloppy strokes.
+
+"Look, since you're 'just walking' anyway," Ryoji said, not looking up from the napkin. "My cousin lives up past the overpass, right over the canal. Turn right at the rice shop, cross the little bridge, third gate on the left—big red mailbox right by the wall. Takes twenty minutes tops if you walk fast. I owe him his spare shutter key before morning. You drop this in the red mailbox by the gate, don't even have to knock or talk to anybody."
+
+He finished a lopsided square with an arrow pointing at it, slid the napkin and the vinyl pouch three inches toward my knuckles, and reached into his jeans pocket. A heavy five-hundred-yen coin hit the tabletop with a sharp metallic ring right beside my saucer and the corner of Noguchi-san's paper bill slip.
+
+"Coffee's on me," Ryoji said easily. "Saves me a lecture, gets you your walk. Everybody wins."
+
+I stared down at the crooked ink lines on the napkin.
+
+No. Just say no. Say I'm heading the other way, say I have to get home, pick up my own slip and walk out.
+
+The words sat right there behind my teeth and wouldn't move. Half a step to my right, Kenta's charcoal parka still filled most of the narrow aisle—not blocking me, not staring at me, just sitting there like a wall of heavy canvas I'd have to turn sideways to brush past. Turning this down out loud meant arguing across a three-foot booth while Noguchi-san stood ten paces away behind the siphon and the older man sat by the glass pretending we didn't exist. Starting a stiff, awkward standoff over a stupid errand felt worse than any cold street outside.
+
+My eyes dropped back to the napkin. Past the overpass. Right at the rice shop. Over the canal bridge. Red mailbox by the gate.
+
+A line from A to B. One clear direction, and a reason to stand up right now and leave this booth behind.
+
+I nodded once, too fast, reached out with steady fingers, and picked up the zippered vinyl pouch and the folded paper napkin. I slid out of the burgundy booth and stood up briskly, keeping my eyes off Kenta's shoulder as I stepped into the narrow gap of the aisle.
+
+"Red mailbox," I said, voice coming out level and dry. "Past the overpass."
+
+"Yeah, big metal one right on the post—can't miss it," Ryoji said, already leaning back toward his own side of the aisle as Noguchi-san set his two hot coffees down behind him. He waved a casual hand without even watching me walk past the counter. "See? Easy. Kid's got his head screwed on. Told you he wasn't gonna whine about it."
+
+Kenta didn't answer. Behind me, the low murmur of their booth picked right back up as I slid the timber door open and pulled it shut at my back.
+
+***
+
+The biting March air hit my face all at once, and the muffled warmth of the room vanished behind the rail. The small zippered pouch sat heavy in my right duffel coat pocket, knocking dull against my brass apartment key and the scratched metal hinge of my silent flip phone. In my left hand, I kept the folded café napkin pinched tight between cold fingers.
+
+I paused for one breath on the concrete threshold and looked back once across the fogged glass. Inside, the low amber lamps held everything right where I'd left it—Noguchi-san's dark figure standing steady behind the counter, the thin thread of smoke lifting past the regular's evening paper by the window, and the faint, muffled sound of Ryoji's laugh carrying through the pane. The room was already rolling straight on without me.
+
+I turned down the narrow concrete lane toward the orange glow of the wider street.
+
+The air hung dead still between the shuttered walls—not even a stray leaf moving in the gutter—yet the cold hit a shade sharper around the back of my neck and my bare wrists than it had twenty minutes ago, biting straight through my cuff seams like a draft coming off wet stone. Ahead on the left, a tall concrete utility pole threw a pale orange wash across a rolled metal shop shutter. Where the neighbor's roof eaves met the wall, the dark shadow stretched out across the corrugated steel at an angle that looked a fraction too steep for where the streetlamp sat overhead.
+
+My stride checked for half a beat.
+
+I didn't stop, and I didn't look back a second time. Cheap streetlights warped shadows on corrugated metal all the time, my eyes were dry from six hours of staring at small exam print, and walking around with an unbuttoned wool coat in March was bound to make my neck cold.
+
+I tucked my chin down into my wool collar, shoved my bare hand and the folded napkin into my left pocket beside my wallet, and kept my eyes on the damp road ahead. Two blocks to the overpass. Drop the key, turn around.
+
+At the mouth of the side lane, the wider main road opened out under long rows of orange lamps, headlights sweeping past in thin bright smears across the wet asphalt. Ahead above the dark rooflines rose the heavy concrete bulk of the elevated overpass.
+
+I turned toward it and kept walking.

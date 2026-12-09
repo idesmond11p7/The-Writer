@@ -1,87 +1,77 @@
 # Chapter 8 — The Architecture of Waiting (Pass 1: Scenes 1–3)
 
-The dented aluminum kettle hit a full boil with a loose, tinny rattle against its lid, loud enough to make the rest of the apartment sound smaller than it was.
+The low hum under the kettle thickened into a steady rumble, and then the loose aluminum lid began to chatter against the rim.
 
-Above the stainless sink, the bare fluorescent tube threw flat, shadowless white down across the narrow kitchen corridor. Every dull edge stood exposed in it—the pale lime ring around the faucet base, the chipped morning mug beside the drying rack, the faint yellow water stain along the plaster seam. Nothing in that glare got to soften or recede. Even the steam climbing out of the spout turned chalky before thinning into the cold air.
+I pushed up off the edge of the folded futon and stepped into the pale strip of light above the sink. The bare fluorescent tube buzzed at the edge of hearing, flattening the stainless counter, the yellow water stain along the plaster seam, and the chipped morning coffee mug still waiting beside the faucet. I turned the plastic burner dial back until the gas ring snapped out. Steam rose thick and white from the spout as I dropped a tea bag into a clean stoneware mug and poured boiling water nearly to the brim. I set the mug down right beside the chipped morning one and stood there for a second with one hand still resting on the kettle handle.
 
-I shut off the gas ring. The blue flame vanished with a hollow pop, and the silence rushed straight back in. I dropped a tea bag into a stoneware mug, poured boiling water nearly to the rim, and set it beside the brown application envelope on the low wooden table.
+Through the narrow doorway, the six-tatami room sat dim and still. On the low wooden table, the blue plastic placard stamped *1044* lay square on top of the examination slip and the brown transfer envelope. Inside that envelope sat two pages of neat transfer credits, crisp red stamps, and a sponsor office line with a ward code—everything verified, everything accounted for, and not a single personal note anywhere in the fold. Ten minutes ago I had walked through the front door and said I'm back to an empty hallway, and the plaster walls had handed the words right back to me.
 
-The blue plastic desk placard stamped *1044* rested directly on top of the envelope and my neat examination slip. For six hours today, the rails had been laid down for me—private line, gravel road, darkened ovals, bell. Even the trip home had a clear finish line. Now the kettle was off, Friday morning sat four days away across an empty week, and nobody on earth needed me to stand up until the postman reached the lobby boxes.
+All day there had been a next mark to hit. The early train, the steep approach road, the proctor's silver watch, the booklets moving down the aisles, the ride home over the river bridge. Now the kettle was silent, the registered post wouldn't reach the lobby boxes until Friday morning, and the room had four full days of open floor waiting for me to sit down on it.
 
-I lifted *1044* off the brown paper and turned it once between my thumb and forefinger—blank blue styrene on the back, scuffed pale at one corner from earlier desks. Beside it, the transfer dossier slid halfway out of the envelope with the unhurried authority of a file that had never belonged to a real teenager.
+If I carried that mug back to the futon, I knew exactly how the next three hours would go. I would drink half the tea, let the rest go lukewarm beside my knee, stare at the ceiling seam until nine, and tell myself I'd sort out dinner in ten minutes until the shops shut.
 
-Crisp red stamps sat level in their boxes. Beneath the registration header ran the printed classification—*Overseas Transfer / Independent Curriculum*—followed by neat course equivalencies and, at the base of the guarantor block, an administrative sponsor line listing a municipal fiduciary office, a ward code, and an extension that answered on weekday afternoons. No parent's signature crowding the margin. No home telephone number. If Soma Academy sent a form, that office would stamp it; if the landlord needed rent, an automatic transfer would clear on the twenty-fifth. As long as I stayed inside the printed margins, the paper scaffolding would hold me upright without ever asking who was living inside my ribs.
+Twenty minutes outside. Just walk down toward the station, see what stays open past six, learn which streets cut back toward the apartment before Friday.
 
-Four days. Nobody was going to knock on the door to ask how Mathematics went, and no classmate was going to complain about Question twenty-four over cheap noodles. Even if I sat beside this low table staring at red ink until Thursday night, not a single person in the ward would notice the light hadn't moved.
+I cut the thought off before it could start arguing with itself and stepped into the narrow entry. I grabbed my brass apartment key off the shelf, pulled the heavy charcoal duffel coat down from the wall hook, and checked both deep pockets—my worn black leather wallet still sitting on the left from the exam, and my silver Panasonic flip handset on the right, scratched along the hinge and dead silent, with no saved numbers and no calls coming in. I dropped the brass key in beside the phone.
 
-The tea darkened from pale amber to deep brown, sending a thin ribbon of heat across my wrist. I looked at the rim of the mug, waited for the urge to drink it, and felt only the flat dry buzz of the kitchen tube pressing against the back of my neck.
-
-I left the mug steaming beside *1044* and pulled my charcoal-grey wool duffel coat back over my shoulders.
-
-On the small shelf by the entry, I squared the banknotes inside my worn black leather wallet and tucked the stiff paper transit map into my inner pocket along its white-worn crease. Beside them lay the scuffed silver Panasonic flip phone—blank black glass, dead battery, dead hinge, useless since the morning I woke up here. Without stopping to ask why I was carrying a brick of dead plastic into the cold, I dropped it into my right coat pocket. The knit gloves stayed sitting beside the keys. I didn't touch a single wooden toggle down the front of the coat.
-
-My pulse sat easy against my collar. My hands hung loose without a tremor, and my breathing stayed slow. That made it easy to package the exit as logistics: four hours under a cheap kitchen tube staring at stamped paper was useless, while learning the side streets before Friday morning made practical sense. One lap around the neighborhood, maybe proper dinner, back before nine.
-
-Behind me, the door latched shut with the harsh fluorescent bar still burning over the stainless sink and the cooling cup of tea.
+Behind me, steam still curled up off the untouched mug under the burning kitchen tube. I didn't switch the light off. I shrugged the coat over my shoulders, stepped into my leather lace-ups in the cold genkan, and left the wooden toggles unfastened down the front. The steel door pulled shut behind me with a heavy click, and the hallway dropped away.
 
 ***
 
-Harsh kitchen white snapped straight into heavy amber-orange sodium light.
+My leather heels rang dull and metallic all the way down the exterior iron stairs. At the bottom, the narrow two-lane road stretched away without a sidewalk, marked only by scuffed white lines along the curb. Across the intersection, the dry cleaner's steel shutter—pulled halfway down when I walked home at dusk—now stood locked all the way to the pavement.
 
-Tall concrete poles lined the narrow two-lane road, soaking the whole residential block in a flat, copper-yellow wash that drained every cool color dead. Dark cedar hedges behind the block walls lost their green completely and collapsed into matte soot. Parked blue and green compacts along the curb flattened into identical slabs of dull charcoal with greasy orange highlights riding along their roofs. Overhead, the early-March sky stretched clear and bone-cold—no rain, no low cloud cover, just a few pale stars holding out against the city haze above the wires.
+The early-March air sat sharp and clear, cold enough to slip straight inside my open duffel coat and find the collar at my throat. I buried both bare hands in my pockets, my right knuckles resting against the cold metal hinge of the flip phone, and started toward the station.
 
-Straight down at my boots, the damp evening bitumen read like dry, pitted stone. Twenty yards ahead, where the shallow angle of the road caught the streetlamps and sweeping headlamps, that same dull blacktop stretched into long, bruised mirror bands of amber and crimson that broke across the gutter grates and slid away behind each car's tailpipes.
+On either side of the road, stained concrete apartment blocks and shuttered two-story neighborhood shops squeezed the night narrow. Dense concrete utility poles leaned slightly toward the street, tangled black cables slicing hard lines across the dark sky. The uneven orange streetlights washed the damp asphalt in copper pools; straight underfoot the road looked matte and gritty, while thirty yards ahead, the glare and the red taillights of a passing sedan stretched out across the wet surface into long, broken ribbons before closing back into dark stone behind the bumper.
 
-Four-degree air slipped inside my unbuttoned coat and found the thin cotton collar at my throat. I still didn't fasten a toggle. I buried both bare hands in my pockets—left knuckles against the creased transit map, right fingertips bumping the cold metal hinge of the dead Panasonic—and kept walking west toward the station road.
+With walls and rolled metal shutters pressing close on both sides, every small sound bounced back sharp. The scrape of my soles over damp grit carried twice as far as it should have. A bicycle rattled past from behind, its dry chain ticking rhythmically until the rider turned off into a dark side street. Then the road went quiet again except for the low hum of a drink vending machine tucked into a recessed doorway ahead.
 
-By the third block, I caught myself counting sodium poles under my breath. Four, five, six, spaced twenty paces apart past shuttered dry cleaners, tiled liquor shops, and concrete retaining walls plastered with faded ward notices. I was auditing streetlamps in four-degree dark like a bored clerk with nothing better to inventory. A dry twitch pulled at the corner of my mouth once I noticed, though I still hit seven before letting the number drop.
+As I passed its bright white-blue panel, the glare spilled across the concrete and briefly caught the forest-green and pale-gold edge of a stray strand of hair over my left shoulder before the orange dark took it back.
 
-Two minutes ahead at the four-way crossing, a convenience store cut a bright white square out of the orange block. Wide plate glass showed crisp fluorescent shelves, cellophane rice balls, and warm canned coffee lined behind steamy orange heater doors. Thirty seconds more would have bought hot coffee and twenty-degree air without a single complicated sentence.
+In the quiet past the machine, the clear cold air opened out overhead. Far beyond the low tiled roofs, the long metallic rush of a commuter train rolled across a steel river bridge, followed a beat later by the faint *kan-kan-kan* of a level crossing two blocks away, carrying over the dark houses before dying out into the chill.
 
-I stayed on the curb and walked straight past the crosswalk.
+At the next corner, a neighborhood convenience store cut a wide white rectangle out of the dark block. Through the plate glass, bright overhead tubes lit neat rows of plastic-wrapped rice balls, warm canned coffee stacked behind orange glass doors, and a clerk leaning over a register. Warm air and a hot meal sat ten steps away through an automatic door. I kept my hands buried in my coat pockets, let the white glare slide past my shoulder, and stayed on the road.
 
-Half a block beyond the convenience store's white glare, the wider road dropped away behind narrow two-story storefronts, and the orange sodium thinned out between darker eaves. Down a quiet side street smelling of distant woodsmoke and damp concrete, a warm amber rectangle bled through misted sliding glass beside a weathered wooden signboard painted with three faded characters for coffee.
+Half a block past the crossing, I turned off into a narrower concrete-walled side lane where the orange lamps grew sparser. Ahead on the left, a weathered cream lantern hung beside a narrow sliding door of dark wood and frosted glass. Beneath the wood rail, warm yellow light blurred thickly through a lower window fogged white with condensation.
 
-Cold air stung my ears as I crossed the threshold.
+I paused a step short of the glass, cold air biting at my ears, and slid the door open.
 
 ***
 
-A small brass bell clattered against the upper rail, and warm air thick with dark-roasted beans and old tobacco wrapped around my face.
+The timber frame shut behind me, and the street dropped straight down to a muffled wash.
 
-Both the kitchen's flat white glare and the street's copper-orange wash vanished at the glass. Low-wattage tungsten pendants hung deep over the booths under smoked shades, carving tight bright islands across dark lacquered wood, heavy cut-glass ashtrays, and salt shakers while booth corners, lower legs, and scuffed red-velvet backs sank straight into brown-black shadow.
+Heat met my face all at once—heavy, slow warmth carrying roasted coffee beans, toasted bread, damp wool, and the stale sweetness of old cigarette smoke. The room sat low under yellowed ceiling tiles and dark wood paneling, lined with narrow tables and worn burgundy vinyl booths. Low amber pendant lamps hung deep over the booths and the counter, pooling light strictly onto the wood and porcelain while the upper corners of the room stayed dark.
 
-Near the narrow oak counter stood a woman in her late fifties beside a twin-bulb glass coffee siphon. The amber flame beneath the lower globe and a low counter bulb lit her strictly from chest height down, leaving her eyes buried in soft shadow under her brows while warm light caught her rolled white shirt cuffs, dry forearms, a dark cotton apron, and neat stacks of thick porcelain cups lined along the back timber shelf.
+Behind the narrow counter stood a compact, sturdy woman in her late fifties with salt-and-pepper hair pulled tight into a low bun. Her dark sweater sleeves were pushed up to her forearms, one hand resting beside a folded damp cloth while a glass coffee siphon bubbled gently over a small amber flame. She glanced over as the door closed, measured me for half a second without a flicker of surprise, and went right back to watching the flame.
 
-Two booths down sat the only other customer. A damp wool balmacaan overcoat lay draped across the worn red velvet beside him, its broad shoulders rim-lit in pale gold from a frosted wall sconce behind his headrest. His face stayed hidden behind a raised evening broadsheet; warm pendant light bounced flat off the pale newsprint onto thin wire-frame glasses, weathered knuckles, and a slow, vertical ribbon of cigarette smoke drifting up until the dark ceiling swallowed it.
+Near the steamed front window sat the only other customer, an older man in a dark wool overcoat seated side-on to the lane. Passing headlights skimmed pale gold across the fogged glass behind his outline, catching the slow curl of cigarette smoke lifting past his folded evening paper beside a cooling small cup. He didn't look up from the print.
 
-Neither of them looked over for more than a blink.
+I took the far corner booth away from the door, slid across the cool vinyl, and kept my unbuttoned duffel coat on over my shoulders. A short laminated menu stood wedged beside the brass napkin holder. I pulled it out and set it flat under the amber pendant.
 
-I took a far corner booth away from the door, left my unbuttoned wool coat on over my shoulders, and set the laminated brown menu inside the pool of warm light. Seven ordinary lines stared back from the card: house blend, kilimanjaro, café au lait, thick buttered toast, ham sandwich, napolitan spaghetti, cream soda.
+Hot blend. Iced coffee. Café au lait. Thick toast. Ham toast. Napolitan. Cream soda.
 
-I had walked out of a heated apartment into four-degree dark in two seconds flat, crossed four blocks without unfolding my map, and come through a stranger's glass on pure momentum. Now I sat motionless inside a warm booth for thirty full seconds, quietly stuck over picking coffee or toast. Every line on the card felt faintly presumptuous, as if ordering a set meant announcing I had a reason to occupy a booth for forty minutes. My eyes tracked from house blend down to thick toast and back up again while the counter clock ticked through forty quiet seconds.
+My eyes went down the seven lines, then back up to the top, then paused somewhere between blend and toast. Half a minute slipped past while the small flame hissed under the siphon across the room. Sitting in the quiet warmth made my head go slightly blank.
 
-Soft slippers whispered across the dark timber. The counter woman stopped at the edge of the light cone and set down a chilled water glass beside a rolled *oshibori* towel in a small woven tray, warm pendant light catching her dry knuckles against the dark lacquer.
+Just pick coffee and bread. You walked all the way out here to sit down, not stare at laminated plastic like you can't read.
 
-Before she opened her mouth, my head ran straight through the script. She was going to clock the narrow shoulders inside the oversized duffel coat, notice the long dark hair tucked over my collarbone, peg me as a sixteen-year-old wandering out alone after dusk, and steer me gently toward hot milk or cocoa the way adults did when a kid drifted into a smoking room by mistake. Any second now she'd tilt her head, ask if I was waiting for somebody, and shrink the booth to half its size.
+I ran the phrasing through my head twice, trimming it down so I wouldn't stumble over polite endings or sound like a lost teenager who had wandered into an adult smoking room by mistake. Keep it short. Sound like you've ordered at a counter a hundred times.
 
-My body ignored every word of it.
+Soft footsteps crossed the worn timber floorboards. The woman stepped up beside my booth carrying a chilled glass of water and a warm rolled damp towel on a small tray. She hadn't even finished lowering the glass to the wood—her mouth wasn't open yet—when I jumped half a beat ahead of her.
 
-My right hand reached out, lifted the chilled water glass, and set it back onto the paper coaster without a millimeter of rattle. My shoulders stayed loose against the vinyl, my breathing slow and even. When I cut ahead of her cue, my voice came out quiet, dry, and dead level.
+I lifted my gaze straight to hers, held steady without blinking, and fired the line out in a voice that came out light and completely flat, as if we were closing a deal across a desk.
 
-"House blend and the thick toast set, if it's no trouble," I said—a notch more clipped and formal than a neighborhood coffee shop called for. "Black, please."
+"Hot blend. Black. Thick toast, please—no sugar."
 
-Above the rim of the pendant's bright cone, her chin paused for half a beat. The shadow beneath her brows stayed where it was, though the corners of her mouth softened just enough to catch a sliver of warm light—quiet amusement at a teenager speaking like a junior clerk at a hotel counter.
+Her hand stopped two inches above the tabletop with the water glass still pinched in her fingers.
 
-"House blend, black, and the toast set," she echoed in a dry, unhurried alto. She dipped her chin once, lifted the laminated card off the table, and returned to the glowing amber siphon behind the counter.
+For a fraction of a second, nothing moved under the low pendant. She tilted her chin down a millimeter and looked straight at me over the top rim of her brass half-frame glasses, her face giving nothing away.
 
-Two booths down, a newspaper page rustled softly as the regular folded to the financial columns. The glass siphon bubbled with a muted rush, sending a fresh wave of toasted steam into the dim room.
+"Hai."
 
-Five minutes later, she set down a thick cream porcelain cup of black coffee and a small plate holding two fat halves of golden buttered toast cut on the diagonal, their crusts glistening under the low pendant. She laid a small plastic bill slip face-down beside the glass ashtray and left me in peace.
+She set the chilled water glass down on the coaster, placed the warm towel beside it, and turned straight back toward the glowing amber siphon behind the counter.
 
-I peeled the warm *oshibori* open, wiped the cold stiffness off my palms, and wrapped both hands around the hot ceramic cup. My pulse stayed flat and unhurried; my fingers held the stoneware without a twitch. I settled my shoulders back into the shadowed vinyl of the corner booth and let the heat soak into my skin.
+I let out a slow breath through my nose and leaned back against the burgundy vinyl, peeling the warm damp towel open to rub the street chill out of my palms. Clean. Didn't stutter. Handled it like a local. Not a single awkward pause, no asking if I was sure about black coffee, no extra questions.
 
-Read the angle before anyone speaks. Clip the formal register tight enough to close the gap. Keep the voice flat, stay one step ahead of the room, and nobody pokes at the seams. It had worked at the academy gate, it had worked in Room 301, and it had just worked right here under a dim tungsten bulb.
+Five minutes later, she returned without a word and set down a thick cream porcelain cup of dark coffee beside a small plate holding two fat halves of golden buttered toast cut on the diagonal, steam still rising from the melted butter. She tucked a narrow paper bill slip under the edge of the saucer and drifted back behind the dark counter to wipe the wood beside the siphon.
 
-I lifted the cup to take my first sip.
-
-Behind me, the brass bell over the sliding glass door rattled hard against its rail, and a sharp wedge of cold night air swept straight across the dark floorboards.
+I took a slow bite of hot toast, then wrapped both cold hands around the warm porcelain cup and let the heat work into my fingers. Across the quiet room, the man by the fogged window turned a creased column of his evening paper with a dry rustle behind his thin ribbon of smoke, while passing headlights skimmed once more across the misted glass.

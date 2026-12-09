@@ -91,7 +91,7 @@ const NAV_ITEMS: NavItem[] = [
     id: 'chapter8',
     label: 'Ch. 8 Waiting',
     icon: Coffee,
-    description: 'Complete (Scenes 1–4), Micro-Concession Trap & Ch. 9 Seam',
+    description: 'Locked v1 (Scenes 1–5), Noguchi-san, Ryoji & Overpass Seam',
   },
   {
     id: 'chapter7',
